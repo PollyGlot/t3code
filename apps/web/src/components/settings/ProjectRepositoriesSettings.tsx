@@ -196,7 +196,7 @@ function CheckoutRepositories({ member }: { member: SidebarProjectGroupMember })
                   aria-label={gt`Remove ${{ name: folder.name }} from the project`}
                   onClick={() => void save({ untrack: folder.path }, gt`Failed to remove folder`)}
                 >
-                  <T>Remove</T>
+                  <T context="take the folder out of the project; it stays on disk">Remove</T>
                 </Button>
               )
             }
